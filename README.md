@@ -1,15 +1,20 @@
 # Moonshine Hyprland Dictation
 
-Push-to-talk speech dictation for **Hyprland** using [Moonshine Voice](https://github.com/moonshine-ai/moonshine) (on-device, English, streaming). Hold a key, speak, release — a small animated pill shows your voice level, then the transcript is typed into the focused window.
+Push-to-talk dictation for Hyprland using Moonshine Voice. It runs offline on your CPU.
+
+Hold Super+D and speak. Release D and the text is typed into the focused window. A small pill at the bottom shows your voice while you talk.
 
 ![Dictation pill while listening](screenshot.png)
 
-- **Model:** Moonshine Medium Streaming (English, 245M params, ~257 MB download) — runs real-time on CPU
-- **Pill UI:** compact AMOLED-black capsule (GTK3 + layer-shell) with blood-red waveform that reacts to your voice; deep-red pulsing while transcribing
-- **Typing:** via `wtype` (Wayland virtual keyboard), `wl-copy` fallback — focus is never stolen by the pill
-- **Safety:** mic is open only while the key is held; silence gate, loading-race fix, and auto-stop failsafes mean the pill can never get stuck on screen
+## Features
 
-## Quick install (EndeavourOS / Arch + Hyprland)
+- Medium Streaming English model. Fast on CPU.
+- Small black pill with a red waveform.
+- The pill never steals focus.
+- Microphone is only open while you hold the key.
+- Works offline. No account or API key needed.
+
+## Install
 
 ```bash
 git clone <your-repo-url> moonshine-hyprland-dictation
@@ -17,22 +22,20 @@ cd moonshine-hyprland-dictation
 ./install.sh
 ```
 
-Then hold **Super+D**, speak, release **D** (then Super). Full details: [INSTALL.md](INSTALL.md).
+Then hold **Super+D**, speak, and release **D** first. Full details are in [INSTALL.md](INSTALL.md).
 
-## Usage
+## Commands
 
-| Action | How |
-|---|---|
-| Dictate | Hold `Super+D`, speak, release `D` first |
-| Stop daemon / unload model | `md quit` |
-| Start from terminal | `md start` (listening session; end with `md stop`) |
-| Cancel current utterance | `md cancel` |
-| Status | `md status` |
+- `md quit`: stop the daemon and unload the model
+- `md start`: start listening from a terminal
+- `md stop`: finish and transcribe
+- `md cancel`: cancel current speech
+- `md status`: show daemon state
 
-`md` is a short alias for `mdictate`; both support `start | stop | cancel | status | quit`.
+`md` is short for `mdictate`.
 
-First press after boot/reload shows "Loading…" for ~2 s while the model loads into RAM; after that the daemon stays resident (mic closed) until `md quit`.
+First use after a reboot takes about 2 seconds to load the model. Later uses are instant.
 
 ## License
 
-MIT (see [LICENSE](LICENSE)). Moonshine English models are MIT-licensed by Moonshine AI.
+MIT. See [LICENSE](LICENSE). Moonshine English models are MIT licensed by Moonshine AI.
