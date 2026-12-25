@@ -17,7 +17,7 @@ Hold Super+D and speak. Release D and the text is typed into the focused window.
 ## Install
 
 ```bash
-git clone <your-repo-url> moonshine-hyprland-dictation
+git clone https://github.com/gokul810/moonshine-dictate.git moonshine-hyprland-dictation
 cd moonshine-hyprland-dictation
 ./install.sh
 ```
