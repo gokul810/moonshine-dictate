@@ -2,6 +2,8 @@
 
 Push-to-talk speech dictation for **Hyprland** using [Moonshine Voice](https://github.com/moonshine-ai/moonshine) (on-device, English, streaming). Hold a key, speak, release — a small animated pill shows your voice level, then the transcript is typed into the focused window.
 
+![Dictation pill while listening](screenshot.png)
+
 - **Model:** Moonshine Medium Streaming (English, 245M params, ~257 MB download) — runs real-time on CPU
 - **Pill UI:** compact AMOLED-black capsule (GTK3 + layer-shell) with blood-red waveform that reacts to your voice; deep-red pulsing while transcribing
 - **Typing:** via `wtype` (Wayland virtual keyboard), `wl-copy` fallback — focus is never stolen by the pill
