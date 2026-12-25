@@ -1,0 +1,16 @@
+# Downloaded speech models (~260 MB) - fetched by install.sh, never commit
+models/
+**/models/
+
+# Python environment & caches
+venv/
+__pycache__/
+*.py[cod]
+
+# Runtime/logs
+*.log
+
+# Editor/OS backups
+*.bak
+*.bak-*
+.DS_Store
