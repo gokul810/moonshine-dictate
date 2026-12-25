@@ -6,8 +6,6 @@ Hold Super+D and speak. Release D and the text is typed into the focused window.
 
 ![Dictation pill while listening](screenshot.png)
 
-![Dictation demo](recording.mp4)
-
 ## Features
 
 - Medium Streaming English model. Fast on CPU.
